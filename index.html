@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rao Misal (राव मिसळ) — Authentic Pure Veg Misal House in Narhe, Pune</title>
+  <meta
+    name="description"
+    content="Rao Misal (राव मिसळ) in Narhe, Pune serves authentic Kolhapuri and Maharashtrian Pure Veg Misal Thalis, Cut Bhel, Pav Bhaji, and refreshing beverages. Open daily 9 AM – 8 PM."
+  />
+  <meta name="theme-color" content="#142A1D" />
+
+  <!-- Fonts: Cormorant Garamond + DM Sans + Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet Interactive Map -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Rao Misal home">
+        <span class="brand-monogram" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <span class="brand-name">Rao Misal</span>
+          <span class="brand-sub">
+            <span class="veg-mark" aria-hidden="true"></span>
+            <span lang="mr">राव मिसळ</span> · Pure Veg
+          </span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="menu.html" class="nav-link">Full Menu</a>
+        <a href="#signatures" class="nav-link">Signatures</a>
+        <a href="#visit" class="nav-link">Location</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Rao+Misal+Narhe+Pune+Maharashtra+411041"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-outline-forest btn-sm"
+        >
+          Directions
+        </a>
+        <a href="menu.html" class="btn btn-forest btn-sm">Explore Menu</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-nav">
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Full Digital Menu</a>
+      <a href="#signatures">Signature Dishes</a>
+      <a href="#table-card">Table QR Card</a>
+      <a href="#visit">Location &amp; Hours</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="menu.html" class="btn btn-forest btn-sm">Explore Menu</a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Rao+Misal+Narhe+Pune+Maharashtra+411041"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline-forest btn-sm"
+      >
+        Get Directions
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <img
+        src="images/hero.webp"
+        alt="Steaming Kolhapuri-style Rao Misal thali with spicy red rassa badli, crispy farsan, buttered pav, taak, dahi, papad, and lime on a dark wooden table"
+        class="hero-media"
+        width="1600"
+        height="900"
+        fetchpriority="high"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span>Narhe</span>
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            <span>Pune</span>
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            <span>100% Pure Veg</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            Authentic spice of<br />
+            <em>Narhe.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Fiery Kolhapuri-style rassa, crunchy golden farsan, butter-toasted pav, and
+            cool masala taak — served fresh every day at Rao Misal (<span lang="mr">राव मिसळ</span>).
+          </p>
+
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-brass">
+              Explore the Menu
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Rao+Misal+Narhe+Pune+Maharashtra+411041"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-light"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Get Directions
+            </a>
+          </div>
+
+          <div class="hero-meta-note" role="note">
+            <span>Parcel Charges: <strong>₹30</strong></span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Single thali sharing: <strong>₹50 extra</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Column Dark Forest Info Strip -->
+    <section class="info-strip" aria-label="Quick highlights">
+      <div class="container">
+        <div class="info-strip-grid">
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="info-label">100% Pure Veg</div>
+              <div class="info-detail">Authentic Maharashtrian dining</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="info-label">Narhe, Pune</div>
+              <div class="info-detail">Easy local access near Selfie Point</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="info-label">Parcel Available</div>
+              <div class="info-detail">₹30 parcel charges per pack</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12"></path>
+                <path d="M6 8h12"></path>
+                <path d="m6 13 8.5 8"></path>
+                <path d="M6 13h3a4 4 0 0 0 0-8"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="info-label">~₹250 for Two</div>
+              <div class="info-detail">Approximate meal cost</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle House Note Strip -->
+    <div class="house-rule-strip" role="note">
+      <div class="container house-rule-inner">
+        <span class="house-rule-badge">House Note</span>
+        <span>
+          <strong>Parcel Charges: ₹30</strong> &nbsp;|&nbsp;
+          Please do not share a single misal thali between two people (<strong>extra ₹50 charge</strong> applies).
+        </span>
+      </div>
+    </div>
+
+    <!-- Featured Dishes (3 Columns) -->
+    <section class="section" id="signatures" aria-labelledby="signatures-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Signature Plates</span>
+            <h2 class="section-title" id="signatures-heading">
+              House favorites, served <em>piping hot.</em>
+            </h2>
+            <p class="section-subtitle">
+              Slow-simmered spice blends, crisp everyday farsan, and soft ladi pav — made for Pune mornings, lunches, and evening cravings.
+            </p>
+          </div>
+          <a href="menu.html" class="text-link">
+            View all 20 items
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="dishes-grid">
+          <!-- Dish 1 -->
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <img
+                src="images/special-misal.webp"
+                alt="Rao Special Misal Thali with 2 farsan vati, rassa badli, butter pavjodi, taak, dahi, papad, salad, kanda vati, and sweet dish"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <span class="dish-tag">House Special</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <div class="dish-title-row">
+                  <span class="veg-mark" aria-label="Pure vegetarian"></span>
+                  <h3 class="dish-title">Rao Special Misal Thali</h3>
+                </div>
+                <span class="dish-price">₹130</span>
+              </div>
+              <p class="dish-marathi" lang="mr">राव स्पेशल मिसळ थाळी</p>
+              <p class="dish-desc">
+                2 farsan vati, rassa badli, butter pavjodi, taak, dahi, papad, salad, kanda vati, and sweet dish.
+              </p>
+              <div class="dish-footer">
+                <span>Complete traditional thali</span>
+                <a href="menu.html?cat=misal" class="text-link">See Misal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 2 -->
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <img
+                src="images/pav-bhaji.webp"
+                alt="Hot Maharashtrian Pav Bhaji topped with melting butter and fresh cilantro beside toasted ladi pav"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <span class="dish-tag">Crowd Favorite</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <div class="dish-title-row">
+                  <span class="veg-mark" aria-label="Pure vegetarian"></span>
+                  <h3 class="dish-title">Pav Bhaji</h3>
+                </div>
+                <span class="dish-price">₹100</span>
+              </div>
+              <p class="dish-marathi" lang="mr">पाव भाजी</p>
+              <p class="dish-desc">
+                Rich, spiced buttered vegetable mash served hot with toasted pav, chopped onion, and fresh lemon.
+              </p>
+              <div class="dish-footer">
+                <span>Served hot with buttered pav</span>
+                <a href="menu.html?cat=snacks" class="text-link">See Snacks</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 3 -->
+          <article class="dish-card reveal">
+            <div class="dish-media">
+              <img
+                src="images/cut-bhel.webp"
+                alt="Rao Special Cut Bhel made with crispy farsan, puffed rice, matki, and spicy misal rassa"
+                width="800"
+                height="600"
+                loading="lazy"
+              />
+              <span class="dish-tag">Evening Hit</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <div class="dish-title-row">
+                  <span class="veg-mark" aria-label="Pure vegetarian"></span>
+                  <h3 class="dish-title">Rao Special Cut Bhel</h3>
+                </div>
+                <span class="dish-price">₹70</span>
+              </div>
+              <p class="dish-marathi" lang="mr">राव स्पे. कट भेळ</p>
+              <p class="dish-desc">
+                Crisp farsan and puffed rice tossed with spicy misal rassa, diced onion, and fresh garnish.
+              </p>
+              <div class="dish-footer">
+                <span>Bold spice &amp; crunch</span>
+                <a href="menu.html?cat=bhel" class="text-link">See Bhel</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Neighborhood Story & Storefront -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="heritage-split reveal">
+          <div class="heritage-media-wrap">
+            <img
+              src="images/venue-frontage.jpg"
+              alt="Welcoming pure vegetarian Maharashtrian misal eatery storefront in Pune with deep forest green trim and warm lantern light"
+              width="1200"
+              height="750"
+              loading="lazy"
+            />
+            <div class="heritage-caption">
+              <span><strong>Rao Misal</strong> · Narhe, Pune</span>
+              <span>Daily 9:00 AM – 8:00 PM</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow eyebrow--forest">The Misal House</span>
+            <h2 class="section-title">
+              Crafted for bold spice &amp; <em>everyday warmth.</em>
+            </h2>
+            <p class="section-subtitle" style="max-width: 50ch;">
+              Whether you stop by after a morning walk near Bhumkar Wasti or bring the family for a Sunday thali, every plate is anchored by freshly prepared Kolhapuri-style kat and honest Maharashtrian hospitality.
+            </p>
+            <p class="section-subtitle" style="max-width: 50ch; margin-top: 0.9rem;">
+              Top off your misal with a chilled glass of Masala Taak (₹20), extra Rassa Badli (₹40), or our signature Crush Cold Coffee (₹60).
+            </p>
+
+            <div class="heritage-stats">
+              <div>
+                <div class="heritage-stat-num">20+</div>
+                <div class="heritage-stat-label">Menu items daily</div>
+              </div>
+              <div>
+                <div class="heritage-stat-num">100%</div>
+                <div class="heritage-stat-label">Pure Vegetarian</div>
+              </div>
+              <div>
+                <div class="heritage-stat-num">₹15</div>
+                <div class="heritage-stat-label">Fresh chai starts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QR Table Card Promo Banner (#ECF0E8) -->
+    <section class="section" id="table-card" style="padding-top: 0;" aria-labelledby="qr-heading">
+      <div class="container">
+        <div class="qr-banner reveal">
+          <div>
+            <span class="eyebrow eyebrow--forest">Digital Table Card</span>
+            <h2 class="qr-banner-title" id="qr-heading">
+              Scan at the table,<br />
+              browse the <em>full menu.</em>
+            </h2>
+            <p class="qr-banner-desc">
+              No waiting for a paper card. Download our print-ready deep forest-green table QR tent with live menu access, Marathi &amp; English dish names, prices, and house notes included.
+            </p>
+            <div class="qr-banner-actions">
+              <button type="button" class="btn btn-forest" id="download-table-qr">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download table QR
+              </button>
+              <a href="menu.html" class="text-link">Open digital menu</a>
+            </div>
+          </div>
+
+          <div class="table-card-stage">
+            <div class="table-card-preview" aria-label="Preview of Rao Misal printable table QR card">
+              <div class="table-card-inner-frame">
+                <div class="table-card-eyebrow">Narhe · Pune · Pure Veg</div>
+                <div class="table-card-brand">Rao Misal</div>
+                <div class="table-card-marathi" lang="mr">राव मिसळ</div>
+                <div class="table-card-qr-box" id="table-card-qr">
+                  <!-- Populated by table-card.js -->
+                </div>
+                <div class="table-card-scan-label">Scan to view menu</div>
+                <div class="table-card-note">
+                  Parcel: ₹30 · No thali sharing (₹50 extra)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Location & Interactive Map Card -->
+    <section class="section" id="visit" style="padding-top: 0;" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="location-card reveal">
+          <div class="location-info">
+            <div>
+              <span class="eyebrow">Visit Us</span>
+              <h2 class="location-title" id="visit-heading">
+                Find us in <em>Narhe, Pune.</em>
+              </h2>
+
+              <div class="contact-list">
+                <div class="contact-row">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Address</div>
+                    <div class="contact-value">
+                      Shop 1, Survey 1/1/6, Bhumkar Wasti,<br />
+                      Near Selfie Point, Narhe, Dhayari,<br />
+                      Pune, Maharashtra 411041
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Enquiries &amp; Parcels</div>
+                    <div class="contact-value">
+                      <a href="tel:+919322174910">+91 93221 74910</a>
+                      <span class="contact-hint">Parcel charges: ₹30 · Dine-in &amp; takeaway</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Opening Hours</div>
+                    <div class="contact-value">
+                      9:00 AM – 8:00 PM
+                      <span class="contact-hint">Open all days · Monday – Sunday</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Rao+Misal+Narhe+Pune+Maharashtra+411041"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-forest btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                Get Directions
+              </a>
+              <a href="tel:+919322174910" class="btn btn-outline-forest btn-sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+                Call Now
+              </a>
+              <a
+                href="Rao-Misal.vcf"
+                download="Rao-Misal.vcf"
+                class="btn btn-outline-forest btn-sm"
+                data-vcard-download
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <line x1="19" y1="8" x2="19" y2="14"></line>
+                  <line x1="22" y1="11" x2="16" y2="11"></line>
+                </svg>
+                Save contact
+              </a>
+            </div>
+          </div>
+
+          <div class="map-pane">
+            <div id="rao-map" aria-label="Interactive map showing Rao Misal in Narhe, Pune"></div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Rao+Misal+Narhe+Pune+Maharashtra+411041"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-floating-pill"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Rao Misal <em>· Pure Veg</em></div>
+          <p class="footer-tagline">
+            Authentic Kolhapuri &amp; Maharashtrian misal thalis, bhel, pav bhaji, and beverages served daily in Narhe, Pune.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Explore</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Full Digital Menu</a></li>
+            <li><a href="menu.html?cat=misal">Misal Thalis</a></li>
+            <li><a href="menu.html?cat=bhel">Bhel &amp; Snacks</a></li>
+            <li><a href="Rao-Misal.vcf" download="Rao-Misal.vcf" data-vcard-download>Save Contact (.vcf)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Narhe, Pune</div>
+          <ul class="footer-links">
+            <li>Bhumkar Wasti, Near Selfie Point</li>
+            <li>Narhe, Pune 411041, Maharashtra</li>
+            <li><a href="tel:+919322174910">+91 93221 74910</a></li>
+            <li>Open Daily: 9:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Rao Misal (<span lang="mr">राव मिसळ</span>), Narhe, Pune.</span>
+        <span class="footer-rules">Parcel Charges: ₹30 · No thali sharing (₹50 extra)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="app.js"></script>
+  <script src="location-map.js"></script>
+  <script src="table-card.js"></script>
+</body>
+</html>
