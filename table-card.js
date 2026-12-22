@@ -1,7 +1,6 @@
 /* ==========================================================================
-   Rao Misal — Table QR Card Preview & High-Res Downloadable PNG Generator
-   Uses qrcode-generator (when loaded) with a deterministic vector fallback
-   so the preview is always crisp and downloadable even offline.
+   Rav Misal (रव मिसळ) — Table QR Card Preview & High-Res Downloadable PNG
+   Preserves existing live URL / QR menu destination behavior.
    ========================================================================== */
 (function () {
   "use strict";
@@ -24,12 +23,11 @@
     } catch (e) {
       // Fallback below
     }
-    return "https://maps.google.com/?q=Rao+Misal+Narhe+Pune";
+    return "https://rao-misal.pages.dev/menu";
   }
 
   var menuUrl = getMenuUrl();
 
-  // Build a real QR matrix via qrcode-generator CDN script if present
   function createQrMatrix(text) {
     if (typeof window.qrcode === "function") {
       try {
@@ -53,8 +51,6 @@
     return null;
   }
 
-  // Deterministic visual fallback matrix (with authentic finder patterns)
-  // if opened strictly offline without the CDN script loaded.
   function createFallbackMatrix() {
     var size = 25;
     var m = [];
@@ -130,19 +126,18 @@
       viewSize +
       " " +
       viewSize +
-      '" role="img" aria-label="QR code to open Rao Misal digital menu" shape-rendering="crispEdges">' +
+      '" role="img" aria-label="QR code to open Rav Misal digital menu" shape-rendering="crispEdges">' +
       '<rect width="' +
       viewSize +
       '" height="' +
       viewSize +
-      '" fill="#FAF8F4"/>' +
+      '" fill="#FAF4EC"/>' +
       '<path d="' +
       paths.join("") +
-      '" fill="#142A1D"/>' +
+      '" fill="#3B1508"/>' +
       "</svg>";
   }
 
-  // Generate high-res printable dark forest table card PNG
   function drawRoundedRect(ctx, x, y, w, h, r) {
     ctx.beginPath();
     ctx.moveTo(x + r, y);
@@ -159,68 +154,80 @@
 
   function downloadTableCardPng(matrix) {
     var width = 900;
-    var height = 1260;
+    var height = 1280;
     var canvas = document.createElement("canvas");
     canvas.width = width;
     canvas.height = height;
     var ctx = canvas.getContext("2d");
 
-    // Deep forest gradient background
+    // Deep roasted maroon-brown gradient echoing original thali photo
     var bg = ctx.createLinearGradient(0, 0, width, height);
-    bg.addColorStop(0, "#1E3D2A");
-    bg.addColorStop(1, "#142A1D");
+    bg.addColorStop(0, "#551D0A");
+    bg.addColorStop(1, "#3B1508");
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, width, height);
 
-    // Outer brass hairline frame
-    ctx.strokeStyle = "rgba(228, 178, 88, 0.58)";
+    // Outer saffron hairline frame
+    ctx.strokeStyle = "rgba(242, 177, 52, 0.75)";
     ctx.lineWidth = 4;
     drawRoundedRect(ctx, 42, 42, width - 84, height - 84, 28);
     ctx.stroke();
 
     // Inner subtle frame
-    ctx.strokeStyle = "rgba(228, 178, 88, 0.28)";
+    ctx.strokeStyle = "rgba(242, 177, 52, 0.34)";
     ctx.lineWidth = 2;
     drawRoundedRect(ctx, 64, 64, width - 128, height - 128, 20);
     ctx.stroke();
 
     // Eyebrow
-    ctx.fillStyle = "#E4B258";
+    ctx.fillStyle = "#F2B134";
     ctx.textAlign = "center";
     ctx.font = '600 22px "DM Sans", -apple-system, sans-serif';
-    ctx.fillText("NARHE  \u00b7  PUNE  \u00b7  PURE VEG", width / 2, 168);
+    ctx.fillText("NARHE  \u00b7  PUNE  \u00b7  PURE VEG", width / 2, 138);
+
+    // Crisp yellow/saffron Marathi wordmark badge echoing original logo
+    var badgeW = 248;
+    var badgeH = 74;
+    var badgeX = (width - badgeW) / 2;
+    var badgeY = 172;
+    ctx.fillStyle = "#F2B134";
+    drawRoundedRect(ctx, badgeX - 6, badgeY - 6, badgeW + 12, badgeH + 12, 16);
+    ctx.fill();
+    ctx.fillStyle = "#F8C935";
+    drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 12);
+    ctx.fill();
+    ctx.strokeStyle = "#3B1508";
+    ctx.lineWidth = 4;
+    drawRoundedRect(ctx, badgeX, badgeY, badgeW, badgeH, 12);
+    ctx.stroke();
+
+    ctx.fillStyle = "#9E1F0C";
+    ctx.font = '700 40px "Noto Sans Devanagari", "DM Sans", sans-serif';
+    ctx.fillText("\u0930\u0935 \u092e\u093f\u0938\u0933", width / 2, badgeY + 51);
 
     // Brand Title
-    ctx.fillStyle = "#FAF8F4";
-    ctx.font = '600 88px "Cormorant Garamond", Georgia, serif';
-    ctx.fillText("Rao Misal", width / 2, 268);
+    ctx.fillStyle = "#FAF4EC";
+    ctx.font = '600 84px "Cormorant Garamond", Georgia, serif';
+    ctx.fillText("Rav Misal", width / 2, 336);
 
-    // Marathi subtitle
-    ctx.fillStyle = "rgba(250, 248, 244, 0.78)";
-    ctx.font = '500 32px "DM Sans", "Noto Sans Devanagari", sans-serif';
-    ctx.fillText("\u0930\u093e\u0935 \u092e\u093f\u0938\u0933", width / 2, 322);
-
-    // Divider line
-    ctx.strokeStyle = "rgba(228, 178, 88, 0.45)";
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(width / 2 - 90, 362);
-    ctx.lineTo(width / 2 + 90, 362);
-    ctx.stroke();
+    // Authentic tagline
+    ctx.fillStyle = "rgba(250, 244, 236, 0.80)";
+    ctx.font = '500 24px "Noto Sans Devanagari", "DM Sans", sans-serif';
+    ctx.fillText("\u0907\u0925\u0947 \u092b\u0915\u094d\u0924 \u091a\u0935 \u092c\u094b\u0932\u0924\u0947", width / 2, 380);
 
     // White QR container
     var qrCardSize = 460;
     var qrCardX = (width - qrCardSize) / 2;
-    var qrCardY = 416;
-    ctx.fillStyle = "#FAF8F4";
+    var qrCardY = 424;
+    ctx.fillStyle = "#FAF4EC";
     drawRoundedRect(ctx, qrCardX, qrCardY, qrCardSize, qrCardSize, 26);
     ctx.fill();
 
-    // Draw QR modules
+    // Draw QR modules in deep roasted brown
     var count = matrix.length;
     var qrMargin = 38;
     var cell = (qrCardSize - qrMargin * 2) / count;
-    ctx.fillStyle = "#142A1D";
+    ctx.fillStyle = "#3B1508";
     for (var r = 0; r < count; r++) {
       for (var c = 0; c < count; c++) {
         if (matrix[r][c]) {
@@ -235,40 +242,40 @@
     }
 
     // Call to action text
-    ctx.fillStyle = "#E4B258";
+    ctx.fillStyle = "#F2B134";
     ctx.font = 'italic 600 42px "Cormorant Garamond", Georgia, serif';
-    ctx.fillText("Scan to view our full menu", width / 2, 956);
+    ctx.fillText("Scan to view our full menu", width / 2, 964);
 
-    ctx.fillStyle = "rgba(250, 248, 244, 0.86)";
+    ctx.fillStyle = "rgba(250, 244, 236, 0.86)";
     ctx.font = '400 24px "DM Sans", -apple-system, sans-serif';
-    ctx.fillText("Misal Thalis  \u00b7  Bhel  \u00b7  Pav Bhaji  \u00b7  Beverages", width / 2, 1006);
+    ctx.fillText("Misal Thalis  \u00b7  Bhel  \u00b7  Pav Bhaji  \u00b7  Beverages", width / 2, 1014);
 
     // House Rules footer pill
-    ctx.fillStyle = "rgba(181, 77, 40, 0.25)";
-    ctx.strokeStyle = "rgba(228, 178, 88, 0.36)";
+    ctx.fillStyle = "rgba(184, 71, 0, 0.34)";
+    ctx.strokeStyle = "rgba(242, 177, 52, 0.45)";
     ctx.lineWidth = 1.5;
-    drawRoundedRect(ctx, 130, 1054, width - 260, 88, 14);
+    drawRoundedRect(ctx, 126, 1064, width - 252, 96, 14);
     ctx.fill();
     ctx.stroke();
 
-    ctx.fillStyle = "#FAF8F4";
-    ctx.font = '500 21px "DM Sans", -apple-system, sans-serif';
-    ctx.fillText("Parcel Charges: \u20b930  |  Single thali sharing: +\u20b950", width / 2, 1094);
-    ctx.fillStyle = "rgba(250, 248, 244, 0.72)";
+    ctx.fillStyle = "#FAF4EC";
+    ctx.font = '600 21px "DM Sans", -apple-system, sans-serif';
+    ctx.fillText("Parcel Charges: \u20b930  |  Single thali sharing: +\u20b950", width / 2, 1106);
+    ctx.fillStyle = "rgba(250, 244, 236, 0.78)";
     ctx.font = '400 18px "DM Sans", -apple-system, sans-serif';
-    ctx.fillText("Daily 9:00 AM \u2013 8:00 PM  \u00b7  Narhe, Pune 411041", width / 2, 1126);
+    ctx.fillText("Daily 9:00 AM \u2013 8:00 PM  \u00b7  Narhe, Pune 411041", width / 2, 1138);
 
     var link = document.createElement("a");
-    link.download = "Rao-Misal-Table-QR.png";
+    link.download = "Rav-Misal-Table-QR.png";
     link.href = canvas.toDataURL("image/png");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
 
-    if (window.showRaoToast) {
-      window.showRaoToast(
+    if (window.showRavToast) {
+      window.showRavToast(
         isRealQr
-          ? "Downloaded printable Rao-Misal-Table-QR.png"
+          ? "Downloaded printable Rav-Misal-Table-QR.png"
           : "Downloaded table card preview (host online for live scan URL)"
       );
     }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rao Misal — Shared UI Behavior (Header, Mobile Drawer, Reveal, Toast)
+   Rav Misal (रव मिसळ) — Shared UI Behavior (Header, Drawer, Reveal, Toast)
    ========================================================================== */
 (function () {
   "use strict";
@@ -92,7 +92,7 @@
   // Reusable toast notification
   var toastEl = null;
   var toastTimer = null;
-  window.showRaoToast = function (message) {
+  window.showRavToast = function (message) {
     if (!toastEl) {
       toastEl = document.createElement("div");
       toastEl.className = "toast";
@@ -115,8 +115,8 @@
   // Save contact feedback
   document.querySelectorAll("[data-vcard-download]").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      if (window.showRaoToast) {
-        window.showRaoToast("Saving Rao Misal contact card (.vcf)…");
+      if (window.showRavToast) {
+        window.showRavToast("Saving Rav Misal contact card (.vcf)…");
       }
     });
   });

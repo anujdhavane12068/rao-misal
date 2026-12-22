@@ -1,5 +1,6 @@
 /* ==========================================================================
-   Rao Misal (राव मिसळ) — Complete Searchable & Filterable Digital Menu
+   Rav Misal (रव मिसळ) — Complete Searchable & Filterable Digital Menu
+   Uses ONLY verified original restaurant photography.
    ========================================================================== */
 (function () {
   "use strict";
@@ -16,15 +17,17 @@
   var MENU_ITEMS = [
     // Misal (मिसळ)
     {
-      id: "rao-special-misal-thali",
+      id: "rav-special-misal-thali",
       category: "misal",
-      name: "Rao Special Misal Thali",
-      mr: "राव स्पेशल मिसळ थाळी",
+      name: "Rav Special Misal Thali",
+      mr: "रव स्पेशल मिसळ थाळी",
       price: 130,
       desc: "2 Farsan Vati, Rassa Badli, Butter Pavjodi, Taak, Dahi, Papad, Salad, Kanda Vati, Sweet Dish.",
       badge: "House Special",
       featured: true,
-      image: "images/special-misal.webp"
+      image: "images/rav-special-misal-original.jpg",
+      imageAlt:
+        "Original Rav Misal portrait photograph showing the complete Rav Special Misal Thali with 2 farsan vati, rassa badli, butter pavjodi, taak, dahi, papad, salad, kanda vati, and sweet dish, including the upper-left Rav Misal logo and Marathi dish name at the bottom"
     },
     {
       id: "dahi-misal-thali",
@@ -34,8 +37,7 @@
       price: 100,
       desc: "Farsan, Rassa Badli, Pavjodi, Dahi, Salad, Kanda Vati.",
       badge: "",
-      featured: false,
-      image: "images/dahi-misal.webp"
+      featured: false
     },
     {
       id: "sadhi-misal-thali",
@@ -45,21 +47,19 @@
       price: 90,
       desc: "Farsan, Rassa Badli, Pavjodi, Kanda Vati.",
       badge: "Classic",
-      featured: false,
-      image: "images/sadhi-misal.webp"
+      featured: false
     },
 
     // Bhel (भेळ)
     {
-      id: "rao-special-cut-bhel",
+      id: "rav-special-cut-bhel",
       category: "bhel",
-      name: "Rao Special Cut Bhel",
-      mr: "राव स्पे. कट भेळ",
+      name: "Rav Special Cut Bhel",
+      mr: "रव स्पे. कट भेळ",
       price: 70,
       desc: "Crisp farsan and puffed rice tossed with spicy misal rassa, onion, and fresh garnish.",
       badge: "Popular",
-      featured: true,
-      image: "images/cut-bhel.webp"
+      featured: false
     },
     {
       id: "matki-bhel",
@@ -69,19 +69,17 @@
       price: 70,
       desc: "Sprouted matki tossed with crunchy farsan, puffed rice, onion, lime, and house spices.",
       badge: "",
-      featured: false,
-      image: "images/matki-bhel.webp"
+      featured: false
     },
     {
-      id: "rao-special-oli-bhel",
+      id: "rav-special-oli-bhel",
       category: "bhel",
-      name: "Rao Special Oli Bhel",
-      mr: "राव स्पे. ओली भेळ",
+      name: "Rav Special Oli Bhel",
+      mr: "रव स्पे. ओली भेळ",
       price: 70,
       desc: "Wet-style bhel layered with tangy chutneys, fresh onion, tomato, coriander, and sev.",
       badge: "",
-      featured: false,
-      image: "images/oli-bhel.webp"
+      featured: false
     },
 
     // Snacks & Mains
@@ -93,8 +91,7 @@
       price: 100,
       desc: "Rich, spiced buttered vegetable mash served hot with toasted pav, onion, and lemon.",
       badge: "Crowd Favorite",
-      featured: true,
-      image: "images/pav-bhaji.webp"
+      featured: false
     },
     {
       id: "pohe",
@@ -104,8 +101,7 @@
       price: 30,
       desc: "Classic Puneri kanda pohe finished with peanuts, coriander, and fresh lemon.",
       badge: "",
-      featured: false,
-      image: "images/pohe.webp"
+      featured: false
     },
 
     // Beverages (पेय)
@@ -117,8 +113,7 @@
       price: 15,
       desc: "Freshly brewed aromatic milk tea.",
       badge: "",
-      featured: false,
-      image: "images/tea.webp"
+      featured: false
     },
     {
       id: "hot-coffee",
@@ -128,8 +123,7 @@
       price: 30,
       desc: "Smooth, frothy hot coffee.",
       badge: "",
-      featured: false,
-      image: "images/hot-coffee.webp"
+      featured: false
     },
     {
       id: "black-coffee",
@@ -139,8 +133,7 @@
       price: 20,
       desc: "Strong, freshly brewed black coffee.",
       badge: "",
-      featured: false,
-      image: "images/black-coffee.webp"
+      featured: false
     },
     {
       id: "lemon-tea",
@@ -150,8 +143,7 @@
       price: 20,
       desc: "Warm, zesty spiced lemon tea.",
       badge: "",
-      featured: false,
-      image: "images/lemon-tea.webp"
+      featured: false
     },
     {
       id: "cold-coffee",
@@ -161,8 +153,7 @@
       price: 45,
       desc: "Chilled creamy blended coffee.",
       badge: "",
-      featured: false,
-      image: "images/cold-coffee.webp"
+      featured: false
     },
     {
       id: "crush-cold-coffee",
@@ -172,8 +163,7 @@
       price: 60,
       desc: "Thick, indulgent cold coffee topped with rich cocoa crush.",
       badge: "",
-      featured: false,
-      image: "images/crush-cold-coffee.webp"
+      featured: false
     },
     {
       id: "masala-taak",
@@ -183,8 +173,7 @@
       price: 20,
       desc: "Cooling spiced buttermilk — the ideal pairing with fiery misal.",
       badge: "Pairs with Misal",
-      featured: false,
-      image: "images/masala-taak.webp"
+      featured: false
     },
 
     // Extras & Sides (इतर पदार्थ)
@@ -196,8 +185,7 @@
       price: 12,
       desc: "Pair of soft, fresh ladi pav.",
       badge: "",
-      featured: false,
-      image: "images/pavjodi.webp"
+      featured: false
     },
     {
       id: "butter-pavjodi",
@@ -207,8 +195,7 @@
       price: 20,
       desc: "Pair of ladi pav toasted golden in butter.",
       badge: "",
-      featured: false,
-      image: "images/butter-pavjodi.webp"
+      featured: false
     },
     {
       id: "farsan-vati",
@@ -218,8 +205,7 @@
       price: 20,
       desc: "Extra bowl of crunchy house farsan mix.",
       badge: "",
-      featured: false,
-      image: "images/farsan-vati.webp"
+      featured: false
     },
     {
       id: "rassa-vati",
@@ -229,8 +215,7 @@
       price: 20,
       desc: "Extra bowl of spicy Kolhapuri-style misal rassa.",
       badge: "",
-      featured: false,
-      image: "images/rassa-vati.webp"
+      featured: false
     },
     {
       id: "rassa-badli",
@@ -240,13 +225,12 @@
       price: 40,
       desc: "Generous tabletop pitcher of piping-hot misal rassa.",
       badge: "",
-      featured: false,
-      image: "images/rassa-badli.webp"
+      featured: false
     }
   ];
 
   // Expose data for inspection/reuse
-  window.RAO_MENU_DATA = { categories: CATEGORIES, items: MENU_ITEMS };
+  window.RAV_MENU_DATA = { categories: CATEGORIES, items: MENU_ITEMS };
 
   var pillsContainer = document.getElementById("category-pills");
   var menuContainer = document.getElementById("menu-sections");
@@ -369,7 +353,7 @@
         "<p>We couldn\u2019t find anything matching \u201c" +
         escapeHtml(state.query.trim()) +
         "\u201d. Try searching for misal, bhel, coffee, or pav.</p>" +
-        '<button type="button" class="btn btn-forest btn-sm" id="reset-menu-filters">Reset filters</button>' +
+        '<button type="button" class="btn btn-orange btn-sm" id="reset-menu-filters">Reset filters</button>' +
         "</div>";
       var resetBtn = document.getElementById("reset-menu-filters");
       if (resetBtn) {
@@ -421,14 +405,14 @@
             var thumbHtml = item.image
               ? '<button type="button" class="menu-item-thumb" data-preview-id="' +
                 escapeHtml(item.id) +
-                '" aria-label="View larger photo of ' +
+                '" aria-label="View full original photo of ' +
                 escapeHtml(item.name) +
                 '">' +
                 '<img src="' +
                 escapeHtml(item.image) +
                 '" alt="' +
-                escapeHtml(item.name) +
-                '" width="480" height="360" loading="lazy" />' +
+                escapeHtml(item.imageAlt || item.name) +
+                '" width="1200" height="1600" loading="lazy" />' +
                 "</button>"
               : "";
             return (
@@ -508,7 +492,6 @@
     });
   }
 
-  // Quick "/" keyboard shortcut to focus search
   document.addEventListener("keydown", function (e) {
     if (
       e.key === "/" &&
@@ -526,7 +509,6 @@
     }
   });
 
-  // Print full menu (temporarily ensure all categories render for print)
   if (printBtn) {
     printBtn.addEventListener("click", function () {
       var prevCat = state.category;
@@ -569,7 +551,7 @@
     if (!item || !item.image) return;
     lastTrigger = triggerEl || null;
     lbImg.src = item.image;
-    lbImg.alt = item.name;
+    lbImg.alt = item.imageAlt || item.name;
     lbTitle.textContent = item.name;
     lbPrice.textContent = "\u20b9" + item.price;
     lbMr.textContent = item.mr;
