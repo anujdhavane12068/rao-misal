@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rav Misal (रव मिसळ) — Shared UI Behavior (Header, Drawer, Reveal, Toast)
+   Rav Misal (राव मिसळ) — Shared UI Behavior (Header, Drawer, Reveal, Toast)
    ========================================================================== */
 (function () {
   "use strict";

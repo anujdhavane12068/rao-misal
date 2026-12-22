@@ -1,6 +1,6 @@
-# Rav Misal (रव मिसळ) — Narhe, Pune
+# Rav Misal (राव मिसळ) — Narhe, Pune
 
-A responsive, static-first website and searchable digital menu for **Rav Misal (रव मिसळ)**, a 100% Pure Veg Kolhapuri & Maharashtrian misal house in Narhe, Pune, Maharashtra.
+A responsive, static-first website and searchable digital menu for **Rav Misal (राव मिसळ)**, a 100% Pure Veg Kolhapuri & Maharashtrian misal house in Narhe, Pune, Maharashtra.
 
 - **Live URL:** https://rao-misal.pages.dev *(preserved existing Cloudflare URL and routes)*
 

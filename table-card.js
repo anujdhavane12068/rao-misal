@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rav Misal (रव मिसळ) — Table QR Card Preview & High-Res Downloadable PNG
+   Rav Misal (राव मिसळ) — Table QR Card Preview & High-Res Downloadable PNG
    Preserves existing live URL / QR menu destination behavior.
    ========================================================================== */
 (function () {
@@ -203,7 +203,7 @@
 
     ctx.fillStyle = "#9E1F0C";
     ctx.font = '700 40px "Noto Sans Devanagari", "DM Sans", sans-serif';
-    ctx.fillText("\u0930\u0935 \u092e\u093f\u0938\u0933", width / 2, badgeY + 51);
+    ctx.fillText("\u0930\u093e\u0935 \u092e\u093f\u0938\u0933", width / 2, badgeY + 51);
 
     // Brand Title
     ctx.fillStyle = "#FAF4EC";

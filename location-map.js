@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rav Misal (रव मिसळ) — Interactive Leaflet Map (Narhe, Pune, Maharashtra)
+   Rav Misal (राव मिसळ) — Interactive Leaflet Map (Narhe, Pune, Maharashtra)
    ========================================================================== */
 (function () {
   "use strict";
@@ -18,7 +18,7 @@
   function showFallback() {
     mapEl.innerHTML =
       '<div class="map-fallback">' +
-      '<div class="rav-pin-inner" style="margin-bottom: 18px;"><span>रव</span></div>' +
+      '<div class="rav-pin-inner" style="margin-bottom: 18px;"><span>राव</span></div>' +
       '<h3 style="font-size: 26px; margin-bottom: 6px; color: #3B1508;">Rav Misal, Narhe</h3>' +
       '<p style="max-width: 30ch; color: #614132; font-size: 14px; margin-bottom: 14px;">' +
       "Bhumkar Wasti, Near Selfie Point, Narhe, Pune 411041</p>" +
@@ -52,7 +52,7 @@
 
     var ravIcon = window.L.divIcon({
       className: "rav-pin",
-      html: '<div class="rav-pin-inner"><span>रव</span></div>',
+      html: '<div class="rav-pin-inner"><span>राव</span></div>',
       iconSize: [36, 36],
       iconAnchor: [18, 36],
       popupAnchor: [0, -36]
@@ -60,7 +60,7 @@
 
     var popupHtml =
       '<div style="font-family: DM Sans, sans-serif; min-width: 196px; padding: 2px 0;">' +
-      '<div style="font-family: Cormorant Garamond, Georgia, serif; font-size: 21px; font-weight: 700; color: #3B1508; line-height: 1.15;">Rav Misal <span style="font-family: Noto Sans Devanagari, DM Sans, sans-serif; font-size: 12.5px; color: #B84700; font-weight: 700;">रव मिसळ</span></div>' +
+      '<div style="font-family: Cormorant Garamond, Georgia, serif; font-size: 21px; font-weight: 700; color: #3B1508; line-height: 1.15;">Rav Misal <span style="font-family: Noto Sans Devanagari, DM Sans, sans-serif; font-size: 12.5px; color: #B84700; font-weight: 700;">राव मिसळ</span></div>' +
       '<div style="font-size: 12.5px; color: #614132; margin: 4px 0 8px; line-height: 1.4;">Near Selfie Point, Bhumkar Wasti<br>Narhe, Pune 411041</div>' +
       '<div style="font-size: 12px; color: #551D0A; font-weight: 600; margin-bottom: 8px;">Daily: 9:00 AM \u2013 8:00 PM &middot; Pure Veg</div>' +
       '<a href="' +

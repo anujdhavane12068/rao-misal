@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rav Misal (रव मिसळ) — Complete Searchable & Filterable Digital Menu
+   Rav Misal (राव मिसळ) — Complete Searchable & Filterable Digital Menu
    Uses ONLY verified original restaurant photography.
    ========================================================================== */
 (function () {
@@ -20,7 +20,7 @@
       id: "rav-special-misal-thali",
       category: "misal",
       name: "Rav Special Misal Thali",
-      mr: "रव स्पेशल मिसळ थाळी",
+      mr: "राव स्पेशल मिसळ थाळी",
       price: 130,
       desc: "2 Farsan Vati, Rassa Badli, Butter Pavjodi, Taak, Dahi, Papad, Salad, Kanda Vati, Sweet Dish.",
       badge: "House Special",
@@ -55,7 +55,7 @@
       id: "rav-special-cut-bhel",
       category: "bhel",
       name: "Rav Special Cut Bhel",
-      mr: "रव स्पे. कट भेळ",
+      mr: "राव स्पे. कट भेळ",
       price: 70,
       desc: "Crisp farsan and puffed rice tossed with spicy misal rassa, onion, and fresh garnish.",
       badge: "Popular",
@@ -75,7 +75,7 @@
       id: "rav-special-oli-bhel",
       category: "bhel",
       name: "Rav Special Oli Bhel",
-      mr: "रव स्पे. ओली भेळ",
+      mr: "राव स्पे. ओली भेळ",
       price: 70,
       desc: "Wet-style bhel layered with tangy chutneys, fresh onion, tomato, coriander, and sev.",
       badge: "",
