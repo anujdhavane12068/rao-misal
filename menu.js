@@ -25,7 +25,7 @@
       desc: "2 Farsan Vati, Rassa Badli, Butter Pavjodi, Taak, Dahi, Papad, Salad, Kanda Vati, Sweet Dish.",
       badge: "House Special",
       featured: true,
-      image: "images/rav-special-misal-original.jpg",
+      image: "images/rav-special-misal-hero.webp",
       imageAlt:
         "Original Rav Misal portrait photograph showing the complete Rav Special Misal Thali with 2 farsan vati, rassa badli, butter pavjodi, taak, dahi, papad, salad, kanda vati, and sweet dish, including the upper-left Rav Misal logo and Marathi dish name at the bottom"
     },
@@ -412,7 +412,7 @@
                 escapeHtml(item.image) +
                 '" alt="' +
                 escapeHtml(item.imageAlt || item.name) +
-                '" width="1200" height="1600" loading="lazy" />' +
+                '" width="1140" height="1484" loading="lazy" />' +
                 "</button>"
               : "";
             return (
